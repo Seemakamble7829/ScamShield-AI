@@ -1,0 +1,18 @@
+ScamShield AI - basic phishing safety guidance
+
+Treat links, file downloads, and requests for personal information in unexpected
+messages with caution, especially when the sender is unknown or cannot be verified.
+Do not use a link in a suspicious message to sign in or provide personal details.
+If a message claims there is an issue with an account, check through the service's
+official app or a website address you already know.
+
+A security warning is useful, but the absence of a warning does not prove that a
+message or website is safe. Evaluate the message itself and verify important
+requests through a trusted channel. The text of a message alone cannot prove who
+sent it or establish fraudulent intent.
+
+Source: Google Gmail Help, "Avoid and report phishing emails"
+https://support.google.com/mail/answer/8253?hl=en
+
+Source: CISA Secure Our World, "Recognize and Report Phishing"
+https://www.cisa.gov/secure-our-world/recognize-and-report-phishing

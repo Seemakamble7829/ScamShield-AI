@@ -1,0 +1,10 @@
+venv/
+.env
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+*.pyc
+data/chroma/
+data/investigations.sqlite3
+data/investigations.sqlite3-shm
+data/investigations.sqlite3-wal
